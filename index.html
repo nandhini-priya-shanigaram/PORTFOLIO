@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nandhini Priya Shanigaram | Software, AI &amp; Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">NP<span class="accent">.</span>dev</a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact" class="btn-sm">Contact</a>
+      </nav>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Warangal, Telangana · Seeking Software, AI/ML &amp; Web Internships</p>
+          <h1>Nandhini Priya Shanigaram</h1>
+          <p class="subtitle">Software Developer | AI Enthusiast | Web Developer</p>
+          <p class="summary">
+            Computer Science undergraduate at SR University building practical web apps and ML systems. Developed a
+            TensorFlow neural network reaching 99.7% test accuracy on CIC-DDOS2019 and shipped Skillora, a freelance
+            talent marketplace.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="./Nandhini_Priya_Resume.pdf" download class="btn-secondary">Download Resume</a>
+            <button type="button" class="btn-ghost" id="copyEmailBtn" data-email="nandhinishanigaram@gmail.com">
+              Copy Email
+            </button>
+          </div>
+          <div class="hero-links">
+            <a href="tel:9063522902">9063522902</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:nandhinishanigaram@gmail.com">nandhinishanigaram@gmail.com</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <aside class="glass-card highlight-card" aria-label="Career snapshot">
+          <div class="profile-header">
+            <div class="profile-avatar-wrap" id="avatarWrap">
+              <img
+                id="profilePhoto"
+                src="./photo.png"
+                alt="Nandhini Priya Shanigaram"
+                class="profile-photo"
+              />
+              <span class="profile-initials" aria-hidden="true">NP</span>
+            </div>
+            <div>
+              <p class="mono-label">SNAPSHOT</p>
+              <p class="profile-role">Software · AI · Web</p>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <div>
+              <span class="stat-val">99.7%</span>
+              <span class="stat-lbl">DDoS Test Accuracy</span>
+            </div>
+            <div>
+              <span class="stat-val">87k</span>
+              <span class="stat-lbl">Traffic Records</span>
+            </div>
+          </div>
+          <ul class="mini-list">
+            <li><strong>B.Tech CSE</strong> · SR University (2024–2028)</li>
+            <li><strong>CGPA:</strong> 7.1/10 (to date)</li>
+            <li><strong>Hackathon:</strong> Smart India Internal Hackathon 2026</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2>About &amp; Education</h2>
+        <div class="two-col">
+          <div class="glass-card">
+            <h3>Summary</h3>
+            <p>
+              Computer Science undergraduate at SR University trained in web application security (CSI Hyderabad
+              internship), cloud development and cloud security (AWS Academy), networking (Cisco CCNA ITN), and Linux OS
+              fundamentals (Infosys Springboard).
+            </p>
+          </div>
+          <div class="glass-card">
+            <h3>Education</h3>
+            <ul class="timeline">
+              <li>
+                <strong>SR University, Warangal</strong> <span>2024–2028 (Expected)</span>
+                <p>B.Tech, Computer Science and Engineering · CGPA: 7.1/10</p>
+                <small>Coursework: Computer Networks, OOP, Data Structures and Algorithms</small>
+              </li>
+              <li>
+                <strong>Narayana Junior College</strong> <span>Intermediate (12th)</span>
+                <p>91.8%</p>
+              </li>
+              <li>
+                <strong>Little Flower High School</strong> <span>SSC (10th)</span>
+                <p>GPA: 8.5</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="filter-bar" id="skillTabs" role="group" aria-label="Filter skills by category">
+          <button type="button" class="chip active" data-skill="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-skill="languages" aria-pressed="false">Languages</button>
+          <button type="button" class="chip" data-skill="ml" aria-pressed="false">Machine Learning</button>
+          <button type="button" class="chip" data-skill="security" aria-pressed="false">Security</button>
+          <button type="button" class="chip" data-skill="cloud" aria-pressed="false">Cloud &amp; Networking</button>
+          <button type="button" class="chip" data-skill="tools" aria-pressed="false">Web &amp; Tools</button>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section reveal">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="two-col">
+          <article class="glass-card">
+            <div class="card-top">
+              <h3>Web Application Security Intern</h3>
+              <span class="badge">May 2026 – Jun 2026</span>
+            </div>
+            <p class="org">Computer Society of India (CSI), Hyderabad Chapter · Remote</p>
+            <ul class="bullets">
+              <li>Completed structured modules, hands-on projects, and graded assessments.</li>
+              <li>Studied common web vulnerabilities and defensive practices through guided labs.</li>
+              <li>Applied secure development, security testing, and reliability practices with mentor guidance.</li>
+            </ul>
+          </article>
+          <article class="glass-card">
+            <div class="card-top">
+              <h3>Industrial Trainee</h3>
+              <span class="badge">Jan 2025 – Mar 2025</span>
+            </div>
+            <p class="org">Intrainz</p>
+            <ul class="bullets">
+              <li>Completed a two-month mentor-led industrial training program.</li>
+              <li>Earned a commendable performance rating.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects">
+            <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="ml" aria-pressed="false">AI / ML</button>
+            <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+          </div>
+        </div>
+        <div class="two-col" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section id="certifications" class="section reveal">
+      <div class="container">
+        <h2>Certifications &amp; Achievements</h2>
+        <div class="glass-card achievement-banner">
+          <strong>Achievement:</strong> Participant, Smart India Internal Hackathon 2026, School of CS and AI, SR
+          University (Sep 2026)
+        </div>
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="two-col">
+          <div class="glass-card">
+            <h3>Let's Connect</h3>
+            <p>Open to internship opportunities in software development, AI/ML, and web engineering.</p>
+            <p><strong>Email:</strong> nandhinishanigaram@gmail.com</p>
+            <p><strong>Phone:</strong> 9063522902</p>
+            <p><strong>Location:</strong> Warangal, Telangana</p>
+          </div>
+          <form class="glass-card contact-form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" required placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required placeholder="you@example.com" />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required placeholder="Share internship details or a note..."></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Nandhini Priya Shanigaram · Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box glass-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <p class="mono-label" id="modalCategory"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <ul class="bullets" id="modalBullets"></ul>
+      <div class="tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
